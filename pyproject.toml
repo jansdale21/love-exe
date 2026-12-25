@@ -1,3 +1,18 @@
+[project]
+name = "love-exe"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.141.1",
+    "motor==3.7.1",
+    "pymongo==4.18.3",
+    "pydantic>=2.6.4",
+    "python-dotenv>=1.0.1",
+    "python-multipart>=0.0.9",
+    "requests>=2.31.0",
+    "cloudinary>=1.44.1",
+]
+
 [tool.vercel]
 entrypoint = "api.index:app"
 
