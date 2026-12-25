@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json.schemastore.org/design-tokens",
+  "app_name": "Love.exe — The 365-Day Quest",
+  "emotional_tone": "Romantic, Dreamy, Playful, Cinematic Arcade, Heartfelt Keepsake",
+  "archetype": "Pastel & Soft (Neo-Romantic Gaming: Soft Baby Pink, Lavender, Dreamy Sky Blue, Cream White, Rose Gold Glow)",
+  "typography": {
+    "fonts": {
+      "heading": "'Outfit Variable', 'Plus Jakarta Sans Variable', system-ui, sans-serif",
+      "body": "'Plus Jakarta Sans Variable', 'DM Sans Variable', sans-serif",
+      "arcade_pixel": "'Geist Mono Variable', 'JetBrains Mono Variable', monospace",
+      "letter_serif": "'Lora Variable', 'Playfair Display Variable', Georgia, serif"
+    },
+    "scale_px": {
+      "display": 56,
+      "h1": 42,
+      "h2": 32,
+      "h3": 24,
+      "h4": 20,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": [
+      "Use 'Outfit Variable' or 'Plus Jakarta Sans Variable' with tracking-tight and font-extrabold for punchy game headings.",
+      "Use 'Geist Mono Variable' for pixel/HUD labels, timers, scramble notation, accuracy stats, and level badges with tracking-wider.",
+      "Use 'Lora Variable' (font-serif) for the romantic love letter and date invitation for a tender, handwritten stationery aesthetic.",
+      "Never use Inter for headings. Keep body tracking under 0.05em."
+    ]
+  },
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#FFF7F9",
+        "on_bg": "#4A2838",
+        "on_bg_muted": "#8A596E",
+        "roles": {
+          "link": "#D6336C",
+          "error": "#E03131",
+          "success": "#2B8A3E",
+          "accent_highlight": "#9C36B5"
+        }
+      },
+      {
+        "name": "panel_glass_light",
+        "kind": "glass",
+        "contrast_against": "#FDF2F4",
+        "guarantee": "backdrop-blur-xl bg-white/85 border border-pink-200/60 shadow-xl",
+        "on_bg": "#3B1E2D",
+        "on_bg_muted": "#784B61",
+        "roles": {
+          "chip_badge": "#8F2D56",
+          "score_accent": "#C2255C"
+        }
+      },
+      {
+        "name": "arcade_dark_arena",
+        "kind": "solid",
+        "bg": "#150D24",
+        "on_bg": "#FDF0F6",
+        "on_bg_muted": "#C2B2D6",
+        "roles": {
+          "neon_pink": "#FF5E97",
+          "neon_lavender": "#B197FC",
+          "neon_blue": "#74C0FC",
+          "neon_yellow": "#FFD43B",
+          "error": "#FF6B6B",
+          "success": "#51CF66"
+        }
+      },
+      {
+        "name": "love_letter_parchment",
+        "kind": "solid",
+        "bg": "#FFFDF7",
+        "on_bg": "#3D2B24",
+        "on_bg_muted": "#785E53",
+        "roles": {
+          "romantic_rose": "#C92A2A",
+          "gold_seal": "#B4690E",
+          "border_pink": "#F4B6C2"
+        }
+      },
+      {
+        "name": "date_invitation_envelope",
+        "kind": "solid",
+        "bg": "#FDE8ED",
+        "on_bg": "#4C1D30",
+        "on_bg_muted": "#854964",
+        "roles": {
+          "stamp_accent": "#A61E4D",
+          "gold_foil": "#A05A00"
+        }
+      },
+      {
+        "name": "floating_music_dock",
+        "kind": "glass",
+        "contrast_against": "#1B0F2B",
+        "guarantee": "backdrop-blur-2xl bg-black/75 border border-pink-300/30 shadow-2xl",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#D6C7E8",
+        "roles": {
+          "active_track": "#FF85B2",
+          "vinyl_glow": "#DA77F2"
+        }
+      }
+    ],
+    "accent": "#E64980",
+    "on_accent": "#FFFFFF",
+    "palette": {
+      "soft_baby_pink": "#FCE8EC",
+      "rose_pink": "#F783AC",
+      "vibrant_heart_pink": "#E64980",
+      "lavender": "#E5DBFF",
+      "pastel_purple": "#D0BFFF",
+      "deep_night_purple": "#150D24",
+      "dreamy_sky_blue": "#D0EBFF",
+      "cream_white": "#FFFDF9",
+      "gold_sparkle": "#FFD43B"
+    }
+  },
+  "entry_surfaces": {
+    "/": "cinematic intro — animated pixel heart loader fading into floating romantic video game welcome screen with player tags, sparkles, and Start Quest CTA",
+    "/missions": "mission command hub — Player One & Two status HUD, glowing 3-step progress bar, 3 glassmorphism mission cards, and locked secret invitation envelope",
+    "/mission/cube": "arcade stage 01 — 3D interactive CSS Rubik's cube simulator & scramble timer with neon pastel move pads and solve detection",
+    "/mission/pingpong": "arcade stage 02 — dreamy neon retro ping pong arena (Player One pink paddle vs Player Two AI lavender paddle, first to 5)",
+    "/mission/aim": "arcade stage 03 — futuristic precision heart-aim trainer (catch 20 floating heart targets under 30s with accuracy rating)",
+    "/unlock": "cinematic unlock reveal — glowing secret envelope bursting with heart confetti particles and unlock fanfare",
+    "/invitation": "romantic date reveal — interactive open-envelope invitation card with Filipino/romantic touches, date/time/venue/dress-code details, and 'I Accept the Date! ♡' confirmation",
+    "/letter": "stationery love letter — cream parchment with paragraph-by-paragraph staggered fade reveal and pulsing heartbeat finale",
+    "/celebration": "victory screen — 8-bit Player 1 & 2 pixel avatars under animated starry sky with unlocked memory reel and replay controls",
+    "/memories": "polaroid keepsake gallery — nostalgic photo tiles, milestone stamps, and handwritten memory captions"
+  },
+  "layout_and_grids": {
+    "general": "Mobile-first responsive design with max-w-5xl containers, generous padding (p-6 to p-12), and fixed glassmorphism navigation/HUD.",
+    "mission_grid": "grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-fr",
+    "arena_containers": "Centered interactive viewport with arcade bezel border, live score HUD on top, and touch/keyboard controls docked at bottom.",
+    "letter_layout": "max-w-2xl mx-auto rounded-3xl p-8 sm:p-12 shadow-2xl border-4 border-pink-200/80 bg-[#FFFDF7]"
+  },
+  "motion": {
+    "engine": "motion/react",
+    "effects": [
+      "Staggered entrance animations on mission cards (delay: 0.1s)",
+      "Floating keyframe animation on pixel hearts, stars, and sparkles (y: [0, -8, 0], duration 3s infinite)",
+      "Smooth level progress bar spring expansion with neon glow pulse",
+      "3D card flip & envelope unfolding transitions using CSS 3D transforms",
+      "Heartbeat pulse on final romantic seal and CTAs (scale: [1, 1.05, 1])",
+      "Canvas confetti burst on stage completions and secret invitation unlock",
+      "Respect prefers-reduced-motion by falling back to simple opacity fades"
+    ]
+  },
+  "sound_and_audio": {
+    "system": "WebAudio API synthetic sound synthesis (chimes, 8-bit victory jingles, button clicks, paddle bleeps) + Persistent Lo-Fi Romantic BGM player with audio toggle, volume slider, and spinning vinyl disc widget"
+  },
+  "accessibility": {
+    "wcag": "APCA & WCAG AA compliant contrast ratios on all text and HUD elements",
+    "keyboard_navigation": "Full arrow key and WASD support for Ping Pong, keyboard bindings for Aim Trainer & Cube controls",
+    "aria_labels": "Clear aria-live announcements for score updates, timers, mission completions, and audio toggles",
+    "touch_support": "Large touch targets (min 44x44px) for mobile gaming on Rubik's cube pads and ping pong touch drag"
+  },
+  "image_urls": [
+    {
+      "category": "romantic_celebration_hero",
+      "description": "Candlelit romantic night skyline / date for celebration background",
+      "url": "https://images.unsplash.com/photo-1513279922550-250c2129b13a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwxfHxyb21hbnRpYyUyMGRhdGUlMjBjb3VwbGUlMjBuaWdodHxlbnwwfHx8fDE3OTgwNzk5NjZ8MA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "romantic_beach_sunset",
+      "description": "Golden sunset beach couple for anniversary memory milestone",
+      "url": "https://images.unsplash.com/photo-1556229868-7b2d4b56b909?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwzfHxyb21hbnRpYyUyMGRhdGUlMjBjb3VwbGUlMjBuaWdodHxlbnwwfHx8fDE3OTgwNzk5NjZ8MA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "romantic_flowers_bouquet",
+      "description": "Blush pink roses and baby's breath bouquet for date invitation card",
+      "url": "https://images.unsplash.com/photo-1610599929392-dd3edc0fce31?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwzfHxyb21hbnRpYyUyMGZsb3dlcnMlMjBsZXR0ZXIlMjBib3VxdWV0fGVufDB8fHx8MTc5ODA3OTk2Nnww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "romantic_letter_stationery",
+      "description": "Floral envelope and love card for the letter reveal background",
+      "url": "https://images.unsplash.com/photo-1697353258084-c7fb64cd3789?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHxyb21hbnRpYyUyMGZsb3dlcnMlMjBsZXR0ZXIlMjBib3VxdWV0fGVufDB8fHx8MTc5ODA3OTk2Nnww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "retro_arcade_gaming",
+      "description": "Neon pink retro arcade aesthetic for gaming nostalgia",
+      "url": "https://images.pexels.com/photos/25798271/pexels-photo-25798271.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  ],
+  "instructions_to_main_agent": [
+    "Build the complete multi-stage romantic gaming adventure with all 3 playable mini-games: 1) Interactive 3D Rubik's Cube with CSS transforms + Scramble timer mode, 2) Canvas Ping Pong game with paddle physics & AI bot (first to 5 wins), 3) Precision Aim Trainer with glowing floating heart targets (20 targets in 30s).",
+    "Persist game progress (missions completed: cube, pingpong, aim, letter unlocked, date accepted) in localStorage so the girlfriend can resume anytime or replay completed missions.",
+    "Include a global persistent floating Lo-Fi Music Player with animated spinning vinyl record, play/pause, volume control, and synthesized WebAudio sound effects (click bleep, victory fanfare, paddle hit, heart pop).",
+    "Implement the cinematic unlock sequence with lock breaking animation, floating hearts canvas/particles, and date invitation unfolding when 3/3 missions are completed.",
+    "Create the romantic letter with cream paper styling, pink ribbons/borders, paragraph-by-paragraph reveal, and interactive RSVP button ('I Accept the Date! ♡') that triggers celebration confetti and saves the confirmation.",
+    "Add a dedicated 'Our Memories' keepsake gallery with polaroid photo cards, sweet captions, and milestone badges.",
+    "Ensure all buttons, interactive items, and HUD elements include data-testid attributes for automated testing."
+  ]
+}

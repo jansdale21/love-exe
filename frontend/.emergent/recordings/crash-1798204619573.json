@@ -1,0 +1,1 @@
+{"kind":"crash","note":"","url":"/celebration","viewport":{"w":1528,"h":732},"error":{"kind":"runtime","message":"Failed to reload /src/pages/Celebration.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)","file":"src/pages/Celebration.tsx","stack":null,"frame":null},"recorder":"off","captured_at":"2026-12-25T13:16:59.573Z","events":[]}
