@@ -22,10 +22,10 @@ const PLAYER_CX = PADDLE_MARGIN + RACKET_RX;
 const BOT_CX = W - PADDLE_MARGIN - RACKET_RX;
 const PLAYER_PLANE = PLAYER_CX + RACKET_RX;
 const BOT_PLANE = BOT_CX - RACKET_RX;
-// Fair Love Bot: quick enough to rally, but still imperfect and beatable.
-const BOT_SPEED = 170;
-const BOT_REACT_X = W * 0.58;
-const BOT_NOISE = 62;
+// Love Bot reacts later and moves a little slower, so rallies are easier to win.
+const BOT_SPEED = 145;
+const BOT_REACT_X = W * 0.62;
+const BOT_NOISE = 75;
 const PLAYER_KEY_SPEED = 470;
 const START_SPEED = 285;
 const MAX_SPEED = 520;
