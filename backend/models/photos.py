@@ -31,7 +31,7 @@ class PhotoUploadSignature(BaseModel):
     api_key: str
     timestamp: int
     public_id: str
-    overwrite: bool
+    overwrite: str
     signature: str
 
 

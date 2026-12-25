@@ -42,7 +42,7 @@ def create_upload_signature() -> dict:
     photo_id = str(uuid.uuid4())
     public_id = f"{APP_NAME}/date-photos/{photo_id}"
     timestamp = int(time.time())
-    params = {"timestamp": timestamp, "public_id": public_id, "overwrite": False}
+    params = {"timestamp": timestamp, "public_id": public_id, "overwrite": "false"}
     try:
         signature = cloudinary.utils.api_sign_request(params, api_secret)
     except CloudinaryError as exc:
@@ -53,7 +53,7 @@ def create_upload_signature() -> dict:
         "api_key": api_key,
         "timestamp": timestamp,
         "public_id": public_id,
-        "overwrite": False,
+        "overwrite": "false",
         "signature": signature,
     }
 

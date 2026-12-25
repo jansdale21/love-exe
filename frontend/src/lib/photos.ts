@@ -34,7 +34,7 @@ interface PhotoUploadSignature {
   api_key: string;
   timestamp: number;
   public_id: string;
-  overwrite: boolean;
+  overwrite: string;
   signature: string;
 }
 

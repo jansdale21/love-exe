@@ -35,7 +35,7 @@ def test_create_upload_signature_signs_private_upload_parameters(monkeypatch):
     assert signed == {
         "timestamp": 1_700_000_000,
         "public_id": expected_public_id,
-        "overwrite": False,
+        "overwrite": "false",
     }
     assert result == {
         "id": str(photo_id),
@@ -43,7 +43,7 @@ def test_create_upload_signature_signs_private_upload_parameters(monkeypatch):
         "api_key": "test-key",
         "timestamp": 1_700_000_000,
         "public_id": expected_public_id,
-        "overwrite": False,
+        "overwrite": "false",
         "signature": "signed-value",
     }
     assert "api_secret" not in result
